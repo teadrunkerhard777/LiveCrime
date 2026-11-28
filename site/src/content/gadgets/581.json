@@ -1,0 +1,8 @@
+{
+  "message_id": "581",
+  "text": "🔵 Nvidia разогнала обучение ИИ-моделей до 13 эксафлопс на 12 288 ускорителях\n\nNvidia представила Generalized Tensor Parallelism (GTP) — систему распределённого обучения больших языковых моделей, которая объединяет несколько способов разделения вычислений между графическими процессорами. Компания продемонстрировала её работу на собственной модели Mixture of Experts [MoE, архитектура с набором специализированных нейросетевых блоков, активируемых в зависимости от входных данных], содержащей 2 трлн параметров.\n\nНа кластере из 12 288 ускорителей Nvidia GB300 система обеспечила производительность 13 эксафлопс (13 × 10¹⁸ операций с плавающей запятой в секунду), или 1060 терафлопс на каждый GPU. Эффективность масштабирования при увеличении кластера с 4096 до 12 288 ускорителей составила…\n\n📅 28 ноября 2026\n📰 iXBT: гаджеты\n#гаджеты",
+  "published_at": "2026-11-28T13:31:43+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/GFxQe2oUnNqbO1ihh9knB9FCCwlY_QhtzYciAXWroYZRHrzUH8mqQU4FviiXYVqwksPdUn8T6u4vLOTUbN80nQfiaPC30Ldzm9reunFYzFIlaLo74ZSb_q--KF9n_CSglZWk8k-6uI4FpaReH45N5BtQbUg5FC6q-yONULhXmuoNWt_tDQt9fEcx5dqOUYlrWOhDaw57CN5-bThd537DW9mDn8N5uYZklq1RtluYAj0b_Tecxzn3XbDmwATYAxG7LEAURMfGQ6cI_WaRWAUWFnLW0gPPBfsBiN69XvJAd6u9uHPsU1Z5RKAN6UzEE5yrXdchXOPXv-_2g1c5rgGUMw.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/581",
+  "source_url": "https://www.ixbt.com/news/2026/11/28/nvidia-razognala-obucenie-ii-modelei-do-13-eksaflops-na-12-288-uskoriteliax.html"
+}
