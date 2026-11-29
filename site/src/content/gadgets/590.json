@@ -1,0 +1,8 @@
+{
+  "message_id": "590",
+  "text": "🔵 Скачанные нейросети сами предлагают запустить троян: на Hugging Face нашли 5 вредоносных моделей\n\nНа платформе Hugging Face обнаружили 5 вредоносных репозиториев с ИИ-моделями, которые содержат скрытые Windows-вирусы или инструкции для запуска вредоносного кода через ИИ-агентов. По данным специалиста по кибербезопасности Düzgün, изучившего 3,27 млн публичных репозиториев, эти модели скачали 2428 раз.\n\nГлавная особенность атаки — вредоносная программа может находиться непосредственно внутри файла нейросети, а сама модель при обычном общении выглядит совершенно исправной.\n\nВ наиболее подробно изученной кампании злоумышленники использовали формат GGUF, распространённый для локального запуска языковых моделей. Они дописали исполняемый файл…\n\n📅 29 ноября 2026\n📰 iXBT: кибербезопасность\n#кибербезопасность",
+  "published_at": "2026-11-29T16:31:33+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/PB9k9-txaGx2OqGntoHbZArIDdLizD5C4EPr7VMxH6ymWaHF7FtIZAbu8E6bpgJFzYIAfcSKqA_IhvCy7IW8EqErOtWvRvecaXGFHRwI_JCpO7pqne2IWhERXmZxA6OYxKMxHd6Qyju5UDe-EpNOiS7Q8wEPdx7OWTimg3-SkSKXONXwCmaZDf9s1vnoUQecKyPSJpkrVUQxVbxSKtyMQBEQmptiGZDmwldjRKm-jh2H07uDVoNeOJzfjClt0yWTYdp8uUT6RaYDLmEwCZ72pFYdw_HHWXUDWZPvXnavU1hZz0yJqKD2zaXJfZujYFRxKSBZ3Ol55lbJ0BijSQlTFg.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/590",
+  "source_url": "https://www.ixbt.com/news/2026/11/29/skacannye-neiroseti-sami-predlagaiut-zapustit-troian-na-hugging-face-nasli-5-vredonosnyx-modelei.html"
+}

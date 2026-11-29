@@ -1,0 +1,8 @@
+{
+  "message_id": "586",
+  "text": "🔵 Модель уровня Qwen 27B, но быстрее в 4 раза: почему все тестируют Inkling 2 Mini\n\n20 ноября случилось то, из-за чего я реально отложил все дела: Thinking Machines Lab, компания бывшего технического директора OpenAI Миры Мурати выпустила Inkling 2 Mini . Открытые веса, лицензия Apache 2.0, 26,4 млрд параметров – и всё это помещается в MacBook с 32 ГБ памяти .\n\nПоэтому я полез в бенчмарки, карточку модели, треды, посмотрел, что нагоняли тестеры на своих видеокартах и даже на iPhone, и собрал всё в один разбор.\n\nПо факту – первая по-настоящему массовая looped-архитектура , которая показывает уровень флагманских открытых моделей 27B-класса, весит около 20 ГБ и запускается на ноутбуке.\n\nНиже – подробный разбор: как устроен цикл внутри модели, что она реально показывает в…\n\n📅 29 ноября 2026\n📰 Habr Новости: гаджеты\n#гаджеты",
+  "published_at": "2026-11-29T04:31:29+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/mYGeBhUJNKut9giR0VcDbkyTB2j2oGqmO8Tsb-HCOrTFG4XIohaREmpAV6DSLmJpSRwr3iMMFiFhgPkPm7lZ6Gv68WnmTG-jumHY_Z2yctF5FDLC8hRnrDinn8tiIsLv3y7Na2FSuT0YNd37VwKG8WxWJJ9BuKuO7zmFhJALVg51Rf9D2Sm7u2IScpNWPXbJED2WpoLgvB7eeVB73nUyNPETv0rZ7SXM7mgc3htA0y7ClFT9UMsnnpUnCHSsz2iBB8OHsjU9mazARNNLiOpfWKm2eQP6tv6OG4Uh15EYCAIkLQqW_224BY1IlL1UuhxWidW_zqW3YgRa6e0Yk9yW6A.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/586",
+  "source_url": "https://habr.com/ru/companies/gptunnel/articles/1113662/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113662"
+}
