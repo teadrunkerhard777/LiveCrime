@@ -185240,5 +185240,40 @@
       ],
       "local_locations": []
     }
+  },
+  {
+    "title": "Россиянку задержали за сожжение младенца в печи",
+    "url": "https://www.mk.ru/incident/2026/12/01/rossiyanku-zaderzhali-za-sozhzhenie-mladenca-v-pechi.html",
+    "published_at": "2026-12-01T11:22:34+03:00",
+    "source": "MK.ru: происшествия",
+    "event_fingerprint": {
+      "topics": [
+        "homicide"
+      ],
+      "tokens": [
+        "летню",
+        "магнитогорск",
+        "младенц",
+        "новорожден",
+        "печи",
+        "россиянк",
+        "сожже",
+        "сына"
+      ],
+      "locations": [
+        "магнитогорск"
+      ],
+      "lead_tokens": [
+        "летню",
+        "магнитогорск",
+        "младенц",
+        "новорожден",
+        "печи",
+        "россиянк",
+        "сожже",
+        "сына"
+      ],
+      "local_locations": []
+    }
   }
 ]
