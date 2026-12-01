@@ -1,0 +1,8 @@
+{
+  "message_id": "593",
+  "text": "🔵 Claude помог обнаружить уязвимость, позволяющую удалённо включать тормоза чужого прицепа\n\nСпециалисты австралийской компании Element Digital обнаружили критическую уязвимость в электронных контроллерах тормозов прицепов Elecbrakes. Посторонний человек мог подключиться к ним по Bluetooth без пароля, сопряжения и авторизации, а затем дистанционно включать тормоза, отпускать их и менять силу торможения.\n\nПроблему обнаружили после того, как пульт управления автомобилем одного из специалистов неожиданно подключился к контроллеру чужого прицепа. Патрик Форк и Джереми Маккарти изучили Android-приложение Elecbrakes, используя Claude для анализа восстановленного из него программного кода.\n\nДальнейшее исследование уязвимости показало, что для управления…\n\n📅 29 ноября 2026\n📰 iXBT: кибербезопасность\n#кибербезопасность",
+  "published_at": "2026-11-30T01:31:24+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/QmDD-DQoxhAfYcnFQK7NDZnlOon2CAwZSf0ps3GYLhF30esSt6C8nmfSG1o-jkfs6jotRlbb0njvqXWTSQnZizMk_-XPJvH_mk99KbZnr6mI0NjVxSETX6x33GiYQ77m6JErqZ16yjQuNp8HzdFjki7mM7zh_Dp5xIkOhLvaWPfOfKd6j69hjUZqMiyt4QM055_MgZWhMzkICSbg7eXTHNuh7ZH9NrCuloBMl9sHS3-FbUYYkoVJds8uPvQiD2tne31uONYOjOuCCpRg8azQXOlLZAMW6VDaf6mPAOLWhA9iCcHw96ZhR__5ejyZijC-eqh6lx4U9NCY0-mP1YdyWA.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/593",
+  "source_url": "https://www.ixbt.com/news/2026/11/29/claude-pomog-obnaruzit-uiazvimost-pozvoliaiushhuiu-udalenno-vkliucat-tormoza-cuzogo-pricepa.html"
+}
