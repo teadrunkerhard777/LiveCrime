@@ -1,0 +1,8 @@
+{
+  "message_id": "606",
+  "text": "🔵 Mistral выпустила Clipstral — мультимодальную модель для поиска по изображениям и видео\n\nMistral AI, французская лаборатория, выложила Mistral Multimodal Embed — сами они называют ее просто Clipstral. Это компактный энкодер на 1,24 млрд параметров под свободной лицензией Apache 2.0, который умеет укладывать текст, картинки и короткие видео в одно векторное пространство размером 1 024 пикселя.\n\nВместе с весами команда из 12 человек во главе с исследователем в области прикладного ИИ, Умберто Томасини, опубликовала технический отчет «Clipstral: Image, Video, and Multilingual Text Embedder». В нем новичка прогнали по 37 бенчмаркам на четырех разных разрешениях и сравнили с 13 открытыми конкурентами — как в своей весовой категории (до 4 млрд параметров), так и…\n\n📅 1 декабря 2026\n📰 Habr Новости: искусственный интеллект\n#ИИ",
+  "published_at": "2026-12-01T16:31:51+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/qTh3oEO246CtrUc-687-moZZtLrowwCpuWPzdKKsyPm9zlXgJeoEMdwNZyU55hc2n3BmXP-DzABJEn4kOwqgBkCtO1KCFDCBbOK5h7RP6-i_a0SuTAsVP03QYXkhQ-9YNc_6WMKCvRs0lFMUvbrwcIT6_nFkgE5d6TIJ4DxEUDChwjynSrQ9VF5Z8zNSw_gLHozasm362k3BttKcoOWXKhaDVkH51GLJCt3_-S2IJt9QL8i6uUnuv6M90j-WdrKmyMezHsGFd6MwecWtEKjw_BvM7tp4LrwT-xVdOqBMMo8qvDQ3SyJ4Hq88GK1yJuJoEfuXviq9ZWBCFwGp-owMcw.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/606",
+  "source_url": "https://habr.com/ru/companies/selectel/articles/1114566/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114566"
+}
