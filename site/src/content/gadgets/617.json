@@ -1,0 +1,8 @@
+{
+  "message_id": "617",
+  "text": "🔵 Нейросеть Google DeepMind подобрала препараты против устойчивого рака щитовидной железы\n\nGoogle DeepMind представила открытую ИИ-модель CellGemma, которая предсказывает, как клетки человека реагируют на лекарства. Нейросеть построена на архитектуре Gemma 4 E4B и обучена на 564 млн состояний клеток — этого хватает, чтобы виртуально проверять тысячи препаратов и генов-мишеней еще до лабораторных опытов.\n\nМодель описывает реакцию клеток на четыре типа воздействий: химические препараты, иммунные сигнальные белки (цитокины), генетические правки с помощью CRISPR и реальные методы лечения из баз данных опухолей. Она запускается на одной современной видеокарте рабочей станции и в шесть раз компактнее прошлогодней модели на 27 млрд параметров.\n\nПо оценке Google, CellGemma улавливает почти на 50% больше…\n\n📅 2 декабря 2026\n📰 Hi-Tech Mail: гаджеты\n#гаджеты",
+  "published_at": "2026-12-03T01:31:34+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/gQwELB968B8AMT-Y5CxTCeYjrkjfoNDjlSzs8WhzUxGnG2-7xiaoZF2z2vHMForajeQxOu5aLb1C3yVgU5LEs2SUtNHntTN4ntN-BKoVhsK7I3xX-kOJydouOtzCaC1gCcf43W_AiRi5cPI3foiFo9cuhhtcYwguOtZPNPxWk7UUnB3afMVjyLY0XA-MmFA3fEEwt0ByyP7XhJVHRrTjDRxmvxqw1PsOdhowxjWfqAGnR6HzHk67xaraXEwFXsFu7oPVm6LRAtzg9jtpjVzEUhTNGqksVVKuMmBaga27xq1eakxEQvzeMRcgHBCuoNQBOmempHsYnotqaXzGg6Kx9Q.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/617",
+  "source_url": "https://hi-tech.mail.ru/news/162343-cellgemma-google-deepmind-rak-shitovidnoj-zhelezy/"
+}

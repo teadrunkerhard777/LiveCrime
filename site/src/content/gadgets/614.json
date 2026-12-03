@@ -1,0 +1,8 @@
+{
+  "message_id": "614",
+  "text": "🔵 Для видеокарт GeForce появился альтернативный драйвер, разработанный энтузиастами — он снимает официальные ограничения\n\nНа GitHub появился открытый проект nvdriver — альтернативный драйвер для видеокарт Nvidia под Linux. Он призван снять программные ограничения, которые компания устанавливает для потребительских GPU.\n\nДрайвер написан на Rust и заменяет только модуль ядра Nvidia. При этом разработчикам не пришлось менять пользовательские компоненты и программное обеспечение: CUDA, cuDNN, NCCL, PyTorch, llama.cpp и другие инструменты сохраняют работоспособность.\n\nСреди заявленных возможностей nvdriver — прямой обмен данными между видеокартами по PCIe (P2P), в том числе между обычными GeForce, поддержка Resizable BAR, неограниченное…\n\n📅 2 декабря 2026\n📰 iXBT: гаджеты\n#гаджеты",
+  "published_at": "2026-12-02T16:31:25+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/G7MzgvsHzbzqylXWTFRL0w3n5HFr8nkybERJTID5rHnFWgOWaCapNBNu5W_uLFSyBl3BXfJafVM4GyE6avuWDFUza110y_x8xa1JG5wWHg1M3mrxsvooi2XAySB6yVh90of_fwoo8baJQS39sklFsPwtTSOzet8ffxckdjfe3J1J-vNKKnlEds8sZfVSV8n4M8X53LxV_DNyb8SVIPmWB3Sj_9FxZOiE4EMSVfDwsIajGYghtoMkn7K38YKwmB8Phd-YA6KHUbN3MYahMw9k-Yid9Sou39ZAOJPMJG8Wh5KSU77ZyBPB1KzUT-Gtqq3cP5MNK-VVeThz89Rg0ESeaw.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/614",
+  "source_url": "https://www.ixbt.com/news/2026/12/02/dlia-videokart-geforce-poiavilsia-alternativnyi-draiver-razrabotannyi-entuziastami-on-snimaet-oficialnye-ograniceniia.html"
+}

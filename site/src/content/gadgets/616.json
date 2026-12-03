@@ -1,0 +1,8 @@
+{
+  "message_id": "616",
+  "text": "🔵 Как я трое суток вытаскивал RAID5 на QNAP: виртуальный массив в RAM, правка суперблоков руками и XOR на Python\n\nРасскажу вам длинную историю как наступить на все грабли, забить на все предостережения, получив черенком граблей по лбу множество раз, всё равно выйти сухим из воды.\n\nПривет! Меня зовут Александр и я в IT уже порядка 15 лет.\n\nВ сериале снимались: развал рейда, бэдблоки, поддельные перебитые диски, сборка виртуального RAID поверх снапшотов в оперативной памяти, ручное поднятие LVM thin-том без штатного thin pool, восстановленмие нечитаемых блоков XOR-ом и правка суперблоков mdadm. Работал я конечно при помощи ИИ-шки, потому что задачи такого уровня и характера не решал никогда - зато узнал много нового и даже решился на статью.\n\nИтак, дано: Домашний NAS QNAP, 4 диска по 2 ТБ…\n\n📅 2 декабря 2026\n📰 Habr Новости: гаджеты\n#гаджеты",
+  "published_at": "2026-12-02T22:31:30+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/SSo4W-XrqpnuVrBxnQWakKREoIqhYq-WL1BKJLtWRA8HUGzor1k_jbjsrMjXPuS2K0qM-UOk4zuzyWZs5n5EHdgmC6W8Aub1HO_3pgyJoIS4kRNnkLNPn0lgdntutI5BHhWlW0_iFAbaEBro3jRkW_1KS8I8YmAcjvrQbcrsnDENlQR0Bv4RrguMwirFevnsxKB9TN-2p9FpkqlaLeH3Z6AuPT1qz2iuABtY2fJLQw0GKmLG3BF9DEf76Wq6syKqtshl7nE9Xzr3nnkNMnwVEX5NfBsOWa2lfo6OnqQJ65B6id1Dpd-DCDpSJwc26eQeb6elLnYVY_OZ_tZEYE-IFA.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/616",
+  "source_url": "https://habr.com/ru/articles/1115284/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115284"
+}
