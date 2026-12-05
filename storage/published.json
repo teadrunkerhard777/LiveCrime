@@ -192576,5 +192576,42 @@
       ],
       "local_locations": []
     }
+  },
+  {
+    "title": "Пожизненное лишение свободы получил россиянин за убийство четырех человек",
+    "url": "https://www.mk.ru/incident/2026/12/04/pozhiznennoe-lishenie-svobody-poluchil-rossiyanin-za-ubiystvo-chetyrekh-chelovek.html",
+    "published_at": "2026-12-04T17:21:31+03:00",
+    "source": "MK.ru: происшествия",
+    "event_fingerprint": {
+      "topics": [
+        "homicide"
+      ],
+      "tokens": [
+        "декабр",
+        "комитет",
+        "лише",
+        "пожизненн",
+        "представител",
+        "россиянин",
+        "свобод",
+        "сегодн",
+        "четырех",
+        "этом"
+      ],
+      "locations": [],
+      "lead_tokens": [
+        "декабр",
+        "комитет",
+        "лише",
+        "пожизненн",
+        "представител",
+        "россиянин",
+        "свобод",
+        "сегодн",
+        "четырех",
+        "этом"
+      ],
+      "local_locations": []
+    }
   }
 ]
