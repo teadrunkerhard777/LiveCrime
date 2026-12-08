@@ -1,0 +1,8 @@
+{
+  "message_id": "653",
+  "text": "🔵 Уязвимость в 24 версиях Windows: российские пользователи Windows оказались под угрозой масштабной кибератаки\n\nЭксперт Positive Technologies Сергей Тарасов обнаружил уязвимость в 24 версиях операционных систем Windows, включая Windows 10 и 11, а также серверные редакции. По оценкам компании, под угрозой могли находиться десятки миллионов компьютеров российских пользователей.\n\nПроблема получила идентификатор CVE-2026-69898 и оценку 7,8 балла из 10 по шкале CVSS 3.1. Она связана с механизмом шифрования файлов EFS, поддерживаемым файловыми системами NTFS и exFAT.\n\nСреди затронутых систем — Windows 10 версий 1809, 21H2 и 22H2, Windows 11 версий 23H2, 24H2, 25H2, 26H1 и 26H2, а также Windows Server 2019, 2022 и 2025.\n\nПо данным…\n\n📅 7 декабря 2026\n📰 iXBT: кибербезопасность\n#кибербезопасность",
+  "published_at": "2026-12-07T13:31:43+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/k-31_x_I_gRnxYi0Dqr-HVdjtg_x8VBxncy97TP_ZnUO86Se2__eHq3ZOEWpqAtHCqWuO9xXi4cq3XgvRSu_7qa-7xDbHimvO7JZ2z8WT2c2Gr0RWXMVYZ6tJiwaB63ExQbtx-5XMkbFbZZrbRloAi5A9hr_bFvX-PPr_6M8kJrXLte3bqByDbmtTP2aqNSPBdL0j038NIXeMkPWvmSZR1jp_9xGTyqcgeRtLkMpqpohcAbJG7ZYRQg8ORgSztMqA2FubRJ61MuqnkG_IELmq56HVILnm5t0FVNZBuEqsGZA-0cARpDms3RUWXY05OyMdJsbipOmtkSJiw-yGnM_Zw.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/653",
+  "source_url": "https://www.ixbt.com/news/2026/12/07/uiazvimost-v-24-versiiax-windows-rossiiskie-polzovateli-windows-okazalis-pod-ugrozoi-masstabnoi-kiberataki.html"
+}
