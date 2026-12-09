@@ -1,0 +1,8 @@
+{
+  "message_id": "665",
+  "text": "🔵 Microsoft выпустила локальные ИИ-модели, которые могут управлять Android-смартфоном\n\nMicrosoft создала семейство ИИ-моделей, которые могут управлять Android-устройством от лица пользователя. Эти модели получили название Sico-GUI и доступны в четырёх вариантах: 0,8 / 2 / 4 / 9 млрд параметров.\n\nMicrosoft создала Sico-GUI на основе моделей Qwen3.5 от Alibaba. Sico-GUI делают скриншот и анализируют то, что на нём есть.\n\nMicrosoft протестировала Sico-GUI с помощью AndroidWorld. Самая крупная модель Sico-GUI успешно справилась с 61,5% задач, а самая младшая — только с 29%.\n\nВсе четыре модели Sico-GUI доступны для бесплатного скачивания под лицензией MIT. Скачать Sico-GUI как обычное приложение не получится — для запуска на Android-смартфоне или в эмуляторе требуется дополнительная настройка.\n\n📅 8 декабря 2026\n📰 Habr Новости: гаджеты\n#гаджеты",
+  "published_at": "2026-12-09T01:31:37+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/hNiTbTjH_T8qTsDvnYhoLmsoZLNfxbA7tLBrcXF2VGPS1I8aGN83vB-KvtbAEFnBZVFIcDnZfRvcVpqZXn4lKRBDz-8WUs6iyUTL0fIch--1M90GcU5WVkvB77m3-f0UqE0O8jyYBtOK8xnohyIyKoOt8Emf4ewYWxfZHw4XIfbidp5MtlyQucs5bdLuqwfC9huXaUIA_VPUx5DgKSLUuNqyfzDjJ-yQilZFawUT9pJ7sP4k0W7D6KHd1VdmmerJjjRjgoIokSfFz4-R_CCHtDrZUVbZgVN8Cr8BGdohrXomXBAqzflFyXRVzbVzyoS1WU5n3xfzVEhe-eoZ03DOdg.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/665",
+  "source_url": "https://habr.com/ru/articles/1117706/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117706"
+}
