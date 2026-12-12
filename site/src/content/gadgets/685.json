@@ -1,0 +1,8 @@
+{
+  "message_id": "685",
+  "text": "🔵 iOS 27 запустили на Android, и даже права root не нужны\n\nРазработчик под ником tiann выпустил iDroid — проект, который позволяет запускать iOS на Android-смартфонах. Причем для этого не нужно получать root-права.\n\nПри первоначальной настройке iDroid скачивает около 11 ГБ данных с серверов Apple. В качестве основы выступает прошивка iOS 27.2.1 для iPhone 14.\n\nДля отображения интерфейса проекта пришлось решить еще одну техническую задачу: iDroid преобразует графические команды Apple Metal в формат Vulkan, который поддерживается GPU Android-смартфонов. В версии 0.4 разработчик добавил поддержку некоторых графических процессоров Arm Mali, включая Mali-G715 (он, например, используется в Google Pixel 9a).\n\nВ iDroid также появилась возможность использовать штатное приложение камеры iOS для съемки на…\n\n📅 11 декабря 2026\n📰 iXBT: гаджеты\n#гаджеты",
+  "published_at": "2026-12-11T16:31:26+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/lUAaYUoEFfp9CQOTx3r0XvWy31Dojv3yzKJiLeaBVpcoTk4lIEM8tjn0C33cJV6m-OEmV5jjz3blz4OBV9DIphjjUKmH2Lp7ZbRP2jAodEto8sYzjq6tph8INao2hg4W2SqxcIqznuV9M78YyFA8GjjQ3yJ8bazsy56YoObb-de8yJ4JtWLhCaE0ZMbtS3DcIB7gYJFMHinu32mGmN8AftArTgMG7LgK490eOhEQR4ku5OhSUYdTDHpooO0ypGEjNvPcv04sFdtYQKCYMfMtDu9iUu3mUiLKpWwPJdK6OJFS1NB7hLlCtCnbll4BjSTMEDtXJDM3fCPjBeWRnm5qHw.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/685",
+  "source_url": "https://www.ixbt.com/news/2026/12/11/ios-27-zapustili-na-android-i-daze-prava-root-ne-nuzny.html"
+}
