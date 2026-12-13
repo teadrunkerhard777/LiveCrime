@@ -1,0 +1,8 @@
+{
+  "message_id": "696",
+  "text": "🔵 Counter-Strike 2 разогнали до 945 тысяч FPS, но есть нюанс: это тысячи независимых игровых симуляций в разрешении 64 × 64 пикселя\n\nРазработчик Эллиот Арледж (Elliot Arledge) воссоздал основные механики и графический движок Counter-Strike 2 в собственном проекте cs2.c. На одной видеокарте Nvidia RTX PRO 6000 Blackwell ему удалось добиться производительности почти в 945 тысяч кадров в секунду.\n\nПроект с открытым исходным кодом написан на C, C++ и CUDA. Он поддерживает семь соревновательных карт и 492 трёхмерные модели, а также воспроизводит механику передвижения, отдачу оружия и физику гранат из оригинальной игры.\n\nВ тестах на RTX PRO 6000 Blackwell проект показал 944 606 FPS на карте Dust2 и 743 471 FPS на Inferno при…\n\n📅 13 декабря 2026\n📰 iXBT: гаджеты\n#гаджеты",
+  "published_at": "2026-12-13T01:31:24+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/IHvantiCvSEhY1XItDS7EzEU09Tfm21BZ4IVWUasDDsfV7lFfSjPuev_JRuv_quZ4gxIzCIN1Ds7MAQ4xgP-m3mJgj0bqrhCFO8hWs2i1yAg6mT8r64f_t31ej7kurxDUEmZvg_inagCpBBjzl5molsGISyGUnJqjXq7uxbnvpakjD7nLYdVP-TD8IW0fciBn5craugum5BAAaU0jR6Ap0rgCxHi0G88-EAQ47z6mtXrASJTqRT3jYMUfdf6f1FVdQL8ut4gXGC32DMl6bvVdcUE9HRHHy_puSOgVW72QFB1Mu-6741H5vSym9PYTZ-2T9SH1H5GYVK_PuCaEAAK_g.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/696",
+  "source_url": "https://www.ixbt.com/news/2026/12/13/counter-strike-2-razognali-do-945-tysiac-fps-no-est-niuans-eto-tysiaci-nezavisimyx-igrovyx-simuliacii-v-razresenii-64-64-pikselia.html"
+}

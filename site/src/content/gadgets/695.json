@@ -1,0 +1,8 @@
+{
+  "message_id": "695",
+  "text": "🔵 Нейросеть оживила смартфон HTC, который не работал 11 лет\n\nВладелец 12-летнего смартфона HTC One M8 смог восстановить работоспособность устройства, лежавшего без дела с 2015 года. Помогла ему локальная ИИ-модель Qwen4-35B-A3B без встроенных ограничений на выполнение задач.\n\nКак рассказал пользователь Reddit под ником motsanity, смартфон перестал нормально работать после обновления Android. Установка более новой прошивки поверх привела к циклической перезагрузке, а Wi-Fi перестал работать.\n\nСначала владелец обратился к DeepSeek Flash, но эта модель отказалась скачивать сторонние утилиты и использовать платные инструменты. Тогда он переключился на Qwen4-35B-A3B (запуск через Polystrata вместе с агентом Hermes Agent).\n\nДля работы использовался компьютер с двумя видеокартами RTX 5060 и 64 ГБ…\n\n📅 12 декабря 2026\n📰 iXBT: гаджеты\n#гаджеты",
+  "published_at": "2026-12-12T22:31:28+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/FB1ye2EcGATd-aiZY1Uu9EHo0WpSw-50a8ZJkVhgFglQjoQs_ZMQ4L1WCo3Ww97eGq5WXdaxq2ehctAPzsPL7_QX8277TOS_lVtqwCPNuRLoIeV0xxgtLufSypINEOavNf1TnxlLlsIGELd7rUE7Qtb8W4Unpl66F0ROLUYnuaJF187wqp-p3y1A-L7JrXIh7gsd0gy3mYSN4YYaf0gBXrCiY0ssPEb1SVmUFxxWof0d20Mw70YYArB79eIJ89IP5j68tLjvoTFGfl-Wht5NCbcDHaRilNxMmVUznv63WFGEQfvTn_pQLaFvEH1L92GCqRCzUR74XnpFqBFqiMFfsA.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/695",
+  "source_url": "https://www.ixbt.com/news/2026/12/12/neiroset-ozivila-smartfon-htc-kotoryi-ne-rabotal-11-let.html"
+}
