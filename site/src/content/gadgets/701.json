@@ -1,0 +1,8 @@
+{
+  "message_id": "701",
+  "text": "🔵 Google Antigravity «убивает» SSD — ИИ-инструмент записывает на накопитель терабайты ненужных данных\n\nИнструмент Google Antigravity для разработки программного обеспечения с помощью искусственного интеллекта может чрезмерно нагружать SSD-накопители. Один из разработчиков обнаружил, что процессы приложения суммарно записали на диск около 210 ТБ данных.\n\nНа проблему обратили внимание после сообщения на официальном форуме Google AI Developers. Пользователь рассказал, что за несколько месяцев его SSD уже израсходовал около 20% заявленного производителем ресурса записи.\n\nВыяснилось, что приложение при появлении новых данных не дописывает их в конец журнала, а каждый раз сохраняет весь файл заново. При этом проверка изменений выполняется примерно раз в…\n\n📅 13 декабря 2026\n📰 iXBT: искусственный интеллект\n#ИИ",
+  "published_at": "2026-12-13T16:31:22+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/pgrRUBOgQ84WZscn8819gTAiriP6E4rK6oLnwVL3oyyDFovy6Z3QDGxppIIHbXvApBv2C2eB2B-t0kbHg8cMlcN5UH1Xx5kpRPVV0Gz_RWjdssn1m1dM7i3WJqpVoeoG3OuxUyGbUwt_y9Rv5zTCsm9V6wibJ2w6u-KMxX44-uytOzRpXUyHl_c3pmCZvTSeCTQGIBUPNjHijYxKBbLK3UrHgjaMqfZrHHlJG_F-LdBKNbsQ1Wca-BSYIIPUeBDCrJ_9U9Ai7A1mW2Aq4EvXAt3S55Tj7D8QTD6uZArhezL65JOJwvHPb6apVDiMrqBJnzhyJcHXuHS4-phjLzK_7w.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/701",
+  "source_url": "https://www.ixbt.com/news/2026/12/13/google-antigravity-ubivaet-ssd-ii-instrument-zapisyvaet-na-nakopitel-terabaity-nenuznyx-dannyx.html"
+}
