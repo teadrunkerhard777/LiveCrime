@@ -208604,5 +208604,42 @@
       ],
       "local_locations": []
     }
+  },
+  {
+    "title": "86-летнюю пенсионерку задержали за убийство и расчленение мужа",
+    "url": "https://www.mk.ru/incident/2026/12/16/86-letnyuyu-pensionerku-zaderzhali-za-ubiystvo-i-raschlenenie-muzha.html",
+    "published_at": "2026-12-16T06:50:56+03:00",
+    "source": "MK.ru: происшествия",
+    "event_fingerprint": {
+      "topics": [
+        "homicide"
+      ],
+      "tokens": [
+        "people",
+        "аллен",
+        "дарлин",
+        "декабр",
+        "журнал",
+        "летней",
+        "летню",
+        "мужа",
+        "пенсионерк",
+        "расчлене"
+      ],
+      "locations": [],
+      "lead_tokens": [
+        "people",
+        "аллен",
+        "дарлин",
+        "декабр",
+        "журнал",
+        "летней",
+        "летню",
+        "мужа",
+        "пенсионерк",
+        "расчлене"
+      ],
+      "local_locations": []
+    }
   }
 ]
