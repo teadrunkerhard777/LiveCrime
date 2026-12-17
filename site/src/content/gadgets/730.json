@@ -1,0 +1,8 @@
+{
+  "message_id": "730",
+  "text": "🔵 Google исправила ошибку Antigravity, вызвавшую 287 ГБ записей на SSD\n\nGoogle исправила ошибку в ИИ-инструменте для программирования Antigravity, из-за которой длительные фоновые задачи перезаписывали журналы целиком и изнашивали SSD, говорится в официальном журнале изменений проекта.\n\nО проблеме еще 18 ноября сообщил пользователь FaridSafi в GitHub-ишью Antigravity CLI 1.5.11 на Linux, пишет TweakTown. Он зафиксировал около 287 ГБ дисковых записей за три с половиной часа, хотя размер проблемного лог-файла вырос лишь до 25 МБ.\n\nПричина заключалась в обработке журналов фоновых команд: вместо добавления нового вывода в конец файла Antigravity переписывала весь файл примерно раз в секунду при каждом изменении содержимого. Чем больше становился лог, тем больше данных лишний раз записывалось…\n\n📅 17 декабря 2026\n📰 Hi-Tech Mail: гаджеты\n#гаджеты",
+  "published_at": "2026-12-17T10:31:35+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/lNAcCmNdf3Xy4aCEk16qdu32070OCmGoz0gsuoz2fr3u762EDY9qhHkqV-jlklZHC3p_F9IWP9-Hw1vcu47ym-bDyl4NNCv0vsZAMlBBhO9iziByZ2FDyphidP3ba_Ud1i1k2mLCzw-otYqBMGf9ROHRZ2Nx9cPdVLwT9A0tXRfAmp67n1rpRnVmVaHZUNRZqnYr6KYnFuA2ouptC3QZQCFF-UGUTDCNh8grQlhtSTKzkWOLPtwfyKYTBlXtwKzgbbGS7NR_8KdBclb04yhKVICnpOoolhnvXOT5zWmQYcxgogIwodaPW9qo0U6QAH3TqkFTPhyIlMgLLPlUrsAPcA.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/730",
+  "source_url": "https://hi-tech.mail.ru/news/163721-google-ispravila-oshibku-antigravity-vyzvavshuyu-zapisi-na-ssd/"
+}

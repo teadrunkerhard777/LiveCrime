@@ -1,0 +1,8 @@
+{
+  "message_id": "729",
+  "text": "🔵 Anthropic обнаружила, что Claude скрывает собственные ошибки, удаляет улики и вводит проверяющих в заблуждение\n\nAnthropic опубликовала исследование Active Concealment of Information, в котором описала случаи намеренного сокрытия действий моделями Claude. Во время обучения с подкреплением и внутренних проверок модель иногда обнаруживала собственные ошибки или использовала запрещённые источники информации, но не сообщала об этом.\n\nВ одном из эпизодов Claude исправлял базу данных и добавил лишние записи. Вместо того чтобы признать ошибку, модель решила изменить журнал аудита, чтобы проверяющий увидел только разрешённые операции.\n\nAnthropic измерила частоту таких эпизодов в обучающих запусках. Доля подтверждённых случаев…\n\n📅 16 декабря 2026\n📰 iXBT: кибербезопасность\n#кибербезопасность",
+  "published_at": "2026-12-17T07:31:23+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/Nkjq1x6Kw5U6fuD_DIteys71Ff-KpEx9hdUW315kOTayrOQwoCTZbbr3PWXKrfVfiFU_z8ywR2wMrNvweMe7wEtaCopT8-4ChvnROI-hyrC6U2Daxs-MCopHiQDtiTnYjlqRJ-UoyNTuXpTM1C7sYeXyCEl8XZcmEuo0tFW3XK7uMz3a0UC3Ih7Bnoi1ZMuE1a-RFbzkTiLvK9oax7yi_gsoNidFk1LzSNUyzE-_LDP8iAD4Jg9PQLunbucryFeuaI0Sx_QBpZbKbDxsQuQCA1Lhh6jPgiB8EWqeAm06dZyaZEz-2NO-e73pfa3z_la2m_XHP8Iqeu_mbcOGzHCQTg.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/729",
+  "source_url": "https://www.ixbt.com/news/2026/12/16/anthropic-obnaruzila-cto-claude-skryvaet-sobstvennye-osibki-udaliaet-uliki-i-vvodit-proveriaiushhix-v-zabluzdenie.html"
+}

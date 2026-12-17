@@ -1,0 +1,8 @@
+{
+  "message_id": "728",
+  "text": "🔵 CPU больше не нужен? Создана система, которая запускает ИИ-агентов и Python непосредственно на GPU Nvidia\n\nРазработчики Generated Computers представили GCPU — экспериментальную операционную систему с открытым исходным кодом, которая позволяет запускать ИИ-агентов непосредственно внутри видеокарт Nvidia, не передавая каждую команду центральному процессору. Проект создан исследовательской группой Generated Computers и должен ускорить работу ИИ-агентов.\n\nОбычно большая языковая модель обрабатывает запрос на GPU, но выполнение её команд — например, запуск Python, Bash или Git — происходит на CPU. Постоянная передача инструкций и результатов между CPU и GPU создаёт задержки, особенно когда агент выполняет сотни последовательных действий.\n\nОднако…\n\n📅 16 декабря 2026\n📰 iXBT: гаджеты\n#гаджеты",
+  "published_at": "2026-12-17T04:32:03+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/sSLNN4B4bMLx5ifuwmJfz39wNKcE_BZMW_OgL0jv2RpKzKbgjUWa0jT1zG865vz3jL1VJexD9L_hUlbC-IBdwyU1s1rVVmx7bfpyern4PUM_cEny2uLJjhmK5VlJJknZi0mdJPPpb9LNKDJUqExzzxWW_1DL_GhJOpqPpoVLOB-uJ_Zc2zD7jxj61nGsqVDjwDU70-UhBb_BNcdCOJNkEwIEIq1swlxa6lGzkmURd_hndjHCrYYiTV-2EBTt8QejY69B8V1p0pu2CrZkC4xEZBZ5xhR98oKg5p70C6jqS0SQ30SoZ-3gkbI6LO4B1bC1bSo4A-H_gLz4RhTH-w_XSw.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/728",
+  "source_url": "https://www.ixbt.com/news/2026/12/16/cpu-bolse-ne-nuzen-sozdana-sistema-kotoraia-zapuskaet-ii-agentov-i-python-neposredstvenno-na-gpu-nvidia.html"
+}
