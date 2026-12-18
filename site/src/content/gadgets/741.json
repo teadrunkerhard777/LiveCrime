@@ -1,0 +1,8 @@
+{
+  "message_id": "741",
+  "text": "🔵 Исследователи представили нейросеть, которая «застряла в прошлом»: её обучили на данных до конца 1999 года\n\nИсследователи General Reasoning выпустили Relic‑Y2K-20B‑Chat — языковую модель на 20 млрд параметров с границей знаний до 31 декабря 1999 года. Модель отвечает так, будто XXI век ещё не наступил, а информацию ищет в интернете до 2000 года.\n\nRelic‑Y2K предобучили на триллионе токенов с учётом повторов. В датасет вошли книги из общественного достояния, веб‑страницы из раннего интернета, научная литература, государственные документы и исходный код.\n\nПосле этого исследователи использовали синтетические примеры от современных моделей. Например, решения старых математических задач или разбор кода в окружениях, настроенных под 1999 год.\n\nЦель проекта — понять, могут ли…\n\n📅 18 декабря 2026\n📰 Habr Новости: искусственный интеллект\n#ИИ",
+  "published_at": "2026-12-18T19:31:30+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/ZCY983VRoDlapRbveFEl9n_uEd9nr56Ba0rFWi-4cLKSH3heCX00VibQEHLs8A8hsh4wamOA8NllNNOq39zIchlxRW9IvFFUzF76S_DS_Ltrc2jwDi34GWU-olFYUr-up0W5vHdyjEa1hHiT76Gw3oW5W2O6mnpnnly4KCFm1Arp6it-0aPSTcqyAx3ryq7LYzAQpY_isDi3uNSTc88enub5apMPjR70PtGNP7mXTab-76yLEKWQDF43Eza7xcLSxKhzdcgdST3reoUCaltBVuszIRyNRVkBIygQZEy6amZta6zgr5_ZuZPP7NqIjnl3oCdFv_h0N4riey7arv9OPg.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/741",
+  "source_url": "https://habr.com/ru/articles/1122162/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122162"
+}
