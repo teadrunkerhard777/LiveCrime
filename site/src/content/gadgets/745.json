@@ -1,0 +1,8 @@
+{
+  "message_id": "745",
+  "text": "🔵 Nvidia выпустила открытую ИИ-модель для программирования с миллионом учебных сред\n\nNvidia представила Nemotron-Labs-Cascade-3-30B-A3B — открытую модель для агентного программирования. Её обучали не только на текстах и примерах кода, но и на почти 1 млн специальных сред и задач, имитирующих работу разработчика.\n\nМодель построена на архитектуре Mixture of Experts (MoE), «смеси экспертов». В ней 30 млрд параметров, но для обработки каждого токена задействуется до 3 млрд.\n\nДля дообучения Nvidia применила Cascade RL и MOPD — метод дистилляции с использованием данных, которые модель получает в процессе собственного взаимодействия с задачами. Разработка продолжает направление Nemotron-Cascade и Nemotron-Cascade 2.\n\nNvidia опубликовала веса…\n\n📅 19 декабря 2026\n📰 iXBT: кибербезопасность\n#кибербезопасность",
+  "published_at": "2026-12-19T07:31:21+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/spm4rmP3DNjjjasPC8a-FNNAjB3x4G2H70oHHsH4CerMsurRgZMTaM7PUjALzlCQYzh9vtpReRUuYzcK3AUxOjLJvq2r6MlxgZMSKIJOcZxBiYoMIQmIT0qMjRlivWd4-c2X852L_k82bt3XJCM7RYDqiFW_3BQ3bz-Ai53Ad8MEXDfdNfQLBX-YJO_nWlxLp6Gea-w-FKh-fYphQDxZq_MVD8cceSckNzXT2XG_IKiIDJP_N1V3uH46qijsd-H7H4i6BEPM82xZ8uP-uv_0n07Q9rJ5AL2BtSIqJxg-4qIidvEi-SwFnr-a-ijd2FADgzserCAOOvGNSY45LAEEPA.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/745",
+  "source_url": "https://www.ixbt.com/news/2026/12/19/nvidia-vypustila-otkrytuiu-ii-model-dlia-programmirovaniia-s-millionom-ucebnyx-sred.html"
+}
