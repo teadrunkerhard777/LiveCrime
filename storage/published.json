@@ -213554,5 +213554,40 @@
       ],
       "local_locations": []
     }
+  },
+  {
+    "title": "Мать застрелили на глазах у троих детей",
+    "url": "https://www.mk.ru/incident/2026/12/21/mat-zastrelili-na-glazakh-u-troikh-detey.html",
+    "published_at": "2026-12-21T05:59:17+03:00",
+    "source": "MK.ru: происшествия",
+    "event_fingerprint": {
+      "topics": [
+        "homicide"
+      ],
+      "tokens": [
+        "глаз",
+        "детей",
+        "дженин",
+        "жесток",
+        "летней",
+        "мать",
+        "спенс",
+        "троих",
+        "флорид"
+      ],
+      "locations": [],
+      "lead_tokens": [
+        "глаз",
+        "детей",
+        "дженин",
+        "жесток",
+        "летней",
+        "мать",
+        "спенс",
+        "троих",
+        "флорид"
+      ],
+      "local_locations": []
+    }
   }
 ]
