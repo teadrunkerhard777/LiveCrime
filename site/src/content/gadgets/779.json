@@ -1,0 +1,8 @@
+{
+  "message_id": "779",
+  "text": "🔵 В NVIDIA App нашли баг: программа изнашивает SSD\n\nИз-за сбоя в NVIDIA App даже один новый скриншот может заставить приложение при следующем запуске заново проиндексировать всю галерею. У пользователя форума NVIDIA под ником JohnB1911 на обработку 27 000 файлов уходило около 40 минут, сообщает Wccftech.\n\nВсе это время игровой оверлей NVIDIA нагружал процессор Intel Core i9-14900K и постоянно перезаписывал файл UGCTracker.json, в котором хранятся сведения о скриншотах и видеозаписях. Если закрыть оверлей или выключить компьютер до завершения индексации, при следующем запуске сканирование начиналось с нуля.\n\nЗа семь недель Windows насчитала около 7 ТБ данных, записанных оверлеем на компьютере JohnB1911. По оценке самого пользователя, на SSD фактически попало лишь 20-40% этого объема.\n\nИзучив…\n\n📅 23 декабря 2026\n📰 Hi-Tech Mail: гаджеты\n#гаджеты",
+  "published_at": "2026-12-23T13:31:27+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/CaUF6cDRzli71mkwNpw4Q5XvM5l633rGS4STNiQSaTRjx-tcodpXJFbgQM1d10A_4Epam5BZamwCmWgVIeOLFnZfLqmc8DnJSVk7EFYRrKDDYxWUMV8hZ2sFCN8_LtJd-B75XwJOuN5Cp8fqobqnxl_c4KsibsNCMc2H2H67v7nPzOIijzEi5mnzX0meI-ziFHOYOVR0L9FzTu_gX-1wJPuEZlYXHINv6ZB3VvXcugkJVXtkiMQH0aYxuO437y4eRsWYvX8DWUELiqSYGS3ucj9uTCikpI5IzbyLPuDYuFgsW50bIYnQQILt5Ko8aEmS4GU9WW4vEKqA665vGB8HgA.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/779",
+  "source_url": "https://hi-tech.mail.ru/news/164409-iz-za-sboya-nvidia-app-mozhet-zanovo-skanirovat-vsyu-galereyu/"
+}
