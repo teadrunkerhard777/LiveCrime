@@ -1,0 +1,8 @@
+{
+  "message_id": "807",
+  "text": "🔵 Все, что вы хотели знать о MCP\n\nГода два назад подключить внешний инструмент к LLM означало скучную работу — ибо там свой формат под каждый сервис, свои костыли, свои обёртки. И вот, в ноябре 2024-го Anthropic открыла Model Context Protocol, попытку сделать один стандарт на всё — любое LLM-приложение цепляется к любым данным и функциям по единым правилам.\n\nДальше события неслись в гору. OpenAI завёл протокол в Codex, Google — в Gemini, Microsoft — в Copilot и VS Code.\n\nНа декабрь 2026 в официальном реестре — 98 926 серверов против 1 204 в конце 2025-го ( census ). Официальные SDK скачивают порядка 700 млн раз в месяц, 5,35 млрд суммарно с момента выхода ( статистика ).\n\nВ этой статье я хочу разобрать протокол целиком. Как он устроен, что поменяла июльская…\n\n📅 26 декабря 2026\n📰 Habr Новости: искусственный интеллект\n#ИИ",
+  "published_at": "2026-12-27T04:31:39+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/VTnxt7PjI1nF-DWxcVAAhmLs6wSl1yIl29k8tCgsQPHXYbyxpSFL9w4QmO3WZQkdvJldyN9tKdftY8_U0b17fAQxd1gnLvlm42x65hvjIdnczij8EKXxOCu7RHMnIlZKI2xWX8blJOBT37kaw0oqNShgnRX8pPYEiMHicio-4wb0SoSz4asATCqUP7QaXQPyXwrjExek_5p-SEDIAIhwnjGR3NpD3sDckiCslQ99VhzKEfzv_yBRMvL9EthjlBm4I5lk2sqBWGC0eYk1flrZrTbigrg0f5-Ab7Nwr7U9kvixuDLDZ1WHAOmEpC5K4n6hRIOIvNT3QHCCBngwT-SQDw.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/807",
+  "source_url": "https://habr.com/ru/companies/bothub/articles/1125506/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125506"
+}
