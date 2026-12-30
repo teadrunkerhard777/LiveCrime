@@ -1,0 +1,8 @@
+{
+  "message_id": "830",
+  "text": "🔵 Google добавила в Gemini офлайн-режим с локальной моделью Gemma 4\n\nAndroid Authority изучила APK-файл приложения Google для Android версии 17.88.13.sa.arm64 и нашла следы функции офлайн-общения в выборе модели Gemini. Эксперты вручную вызвали интерфейс: в списке появилась модель Gemma 4, которую предлагается скачать на устройство.\n\nПри выборе опции открывается окно подтверждения загрузки. По данным издания, размер файла составляет примерно 2,6 ГБ — это значение зашито в приложении.\n\nПользователю не нужно будет выбирать между онлайн- и офлайн-режимом насовсем. По задумке, он сможет начать планировать поездку с Gemini дома, продолжить уточнять маршрут в самолете с загруженной моделью, а после посадки вернуться к облачной версии — все в одном диалоге.\n\nGoogle также готовит подсказку, которая появится при…\n\n📅 29 декабря 2026\n📰 Hi-Tech Mail: гаджеты\n#гаджеты",
+  "published_at": "2026-12-30T01:31:46+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/pOOylq52RYeOzXBotxX_z6_aV2HBNGFEC04RDNv9WHVU9lVQCdhZFH76l5sGpD79UnFAGLH5bxc-M-YdJ7HqBWT4TsrbsgdOZySvESRcJCLq7nTN9p3URs-aKaBBMU4-SBaOFIt27SFzfM87wZNMyosLCFhsaOsvqhSfNQsnn-q25EF6yuqYD8DcCem8JJpL0ZR66iHxmZyWw5ZIioqdhzMKHyIvKPf5uXmMCZZr6vw7kjh0awdii6GqNz_qj6qYQltcfEI41Adfglf2OGGuhvsiy7yRklFtaH4SrZw-QNUOY10379DhwuoFjtVMi_nnTvCnAekO6rq5e2TzElm2zQ.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/830",
+  "source_url": "https://hi-tech.mail.ru/news/164971-google-mozhet-dobavit-v-gemini-oflajn-rezhim/"
+}

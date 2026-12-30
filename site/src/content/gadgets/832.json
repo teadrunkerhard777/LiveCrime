@@ -1,0 +1,8 @@
+{
+  "message_id": "832",
+  "text": "🔵 Вторая молодость для RTX 20 и GTX 16: обычная USB-флешка активирует Resizable BAR без прошивки BIOS\n\nРазработчик под ником Wallsy выпустил бесплатную утилиту с открытым исходным кодом Scorpion's Rebar, позволяющую активировать технологию Resizable BAR на видеокартах Nvidia GeForce RTX 20 и GTX 16.\n\nРаньше владельцам ускорителей поколения Turing приходилось рисковать и прошивать модифицированный BIOS материнской платы, поскольку официально эта функция появилась только в линейке RTX 30 в 2021 году. Новый инструмент работает иначе: он запускается с загрузочной USB-флешки до старта операционной системы, настраивает регистры графического процессора и включает прямой доступ CPU ко всей видеопамяти вместо стандартного окна в 256 МБ без вмешательства в…\n\n📅 30 декабря 2026\n📰 iXBT: гаджеты\n#гаджеты",
+  "published_at": "2026-12-30T07:31:35+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/uHemC4kJION3v4KOruP_6h-JZ6Jxfk5q2UEilPtnSnvuqSBM9P_KE6lN4K5XJC_5XTzl1RyiR2uCz5u-KwN_c3X5OtpY5Iedl_9di1wD4yiHzMGZPnFy596dQQclK2o_24Q2UHZe6ktVZd3LWMDToEGQqxiU0EaT2LMSSShDhIoCF9ffy3VwY6b7yq6a1071f9Mir44GiG03X7ipZ-0CaVRCT-qsCEY59F-X_B7wFVEPmMc_oNNZnzZz6r1PlpFrfCN4UUQnRCCvjMxbFUQngb3dVnZSUIHYrBQ_pdZFSsahGYINYFkwJPTD1b5y4IXUfFzWfxtuqmt6-YBxzSwUUQ.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/832",
+  "source_url": "https://www.ixbt.com/news/2026/12/30/vtoraia-molodost-dlia-rtx-20-i-gtx-16-obycnaia-usb-fleska-aktiviruet-resizable-bar-bez-prosivki-bios.html"
+}
