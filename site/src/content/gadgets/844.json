@@ -1,0 +1,8 @@
+{
+  "message_id": "844",
+  "text": "🔵 Claude тайно сливал данные переписок своих пользователей (в том числе корпоративных) стороннему сервису\n\nClaude Desktop передавала стороннему сервису аналитики Sift названия приватных чатов в открытом виде, а также ссылки на переписки, временные метки активности и сведения об устройствах. Передача данных обнаружена в версиях приложения для macOS и Windows.\n\nУтечку обнаружил исследователь в области ИИ Дэвид Беллами, изучив локальный кэш Claude Desktop на Mac. Позже аудит разработчика Приеша подтвердил выводы Беллами и выявил дополнительные подробности.\n\nОсобое внимание исследователей привлекло использование CNAME cloaking — метода, при котором сторонний трекер маскируется под поддомен основного сервиса. Из-за этого передача данных…\n\n📅 31 декабря 2026\n📰 iXBT: кибербезопасность\n#кибербезопасность",
+  "published_at": "2026-12-31T19:31:41+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/vRmsRHEpC43NEoA4Gwke4MvKy5Sd0hqzkgvBYHSbwYjJwE325trX8xhGvHwwg3KLBeGU1DoiuP9J6vPuNQ0223F4Y5DekMdNa-9YX3mZzkuH19bhJbPyCSre0pZXrGpnoWLYXG8IXBAKLNArrSHpaQU7mFwLcwSEg3eZt3RLDdC-RIKH0D5ryppl4nNCSIkEM-lY4kvVddeOD3grKl6oYS4s-cgwhPZP4KlkpZvZ5nXKP6OKOzrsuQxSEEjs_rsqyHrAbOdPbvtGmVBzCRsiyC4waWV-Qd2xZePGR-rwsUBzwN36dZ12bAfJnphUqUnwv1O3LQ4L-60cPka5LmcN7w.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/844",
+  "source_url": "https://www.ixbt.com/news/2026/12/31/claude-taino-slival-dannye-perepisok-svoix-polzovateliax-v-tom-cisle-korporativnyx-storonnemu-servisu.html"
+}

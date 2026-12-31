@@ -1,0 +1,8 @@
+{
+  "message_id": "839",
+  "text": "🔵 Служба Intel незаметно пишет на SSD 11,5 ГБ в день\n\nСлужба Intel Computing Improvement Program (CIP) в фоновом режиме записывает на твердотельный накопитель до 11,5 ГБ в сутки, то есть примерно 4,2 ТБ за год. Проблему обнаружил разработчик открытого инструмента для мониторинга износа SSD WearWarden, о чем сообщает китайское издание MyDrivers.\n\nРечь идет о версии Intel 2.4.11261, выпущенной 1 декабря. В тесте участвовал ноутбук с процессором Core Ultra X7 358H, 32 ГБ памяти и SSD Crucial P3 на 2 ТБ.\n\nДаже в почти полностью простаивающей виртуальной машине с Windows 11 без доступа в сеть программа записала 2,32 ГБ в файл базы данных размером 28,8 МБ. Разработчик считает, что причина в частом сохранении небольших порций данных: SQLite из-за этого раз за разом переписывает целые страницы.\n\nВ год 11,5 ГБ в день…\n\n📅 30 декабря 2026\n📰 Hi-Tech Mail: гаджеты\n#гаджеты",
+  "published_at": "2026-12-31T04:31:39+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/KxDjlGud9hNjCqTdYySWKTKXCeR7vyBIjpmD_DR7UTNbr-MdzAGpdI1MSyViQMHqZowzRjU9P_n8eSZBmIDX1cg1qtH0-aNFlqiG4BvsVc1xugtGpkZAxHQeHfURHg9DykqPZQ4O-MNsyrjUfvMgzhQSFvPL-pFGMQT_QAwdmALNBe0Ry6TOSIkXmWAFossKH5zlLxgkb-XFtsvqPkSULPdOSaj5io1lU9ZA_i8-hr-LFmB-u7B4HT-hZziMYnhCRI8Z4ztNrYFsd5vcGGcsxwz2dDIDnF0zS6Kz9B9ZICTMiKzWMLeNmjNPRdoFkipn-nP746N488vjTUYfoCKJXg.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/839",
+  "source_url": "https://hi-tech.mail.ru/news/165108-sluzhba-intel-pishet-na-ssd-11-5-gb-v-den/"
+}
