@@ -1,0 +1,8 @@
+{
+  "message_id": "850",
+  "text": "🔵 Разработчик запустил ИИ на калькуляторе с процессором 48 МГц и 150 КБ оперативной памяти — он сам пишет программы\n\nРазработчик под псевдонимом cwklurk сумел запустить небольшую языковую модель CalcLM на графическом калькуляторе Texas Instruments TI-84 Plus CE. Устройство работает без подключения к компьютеру и интернету, а ИИ самостоятельно пишет небольшие программы на языке TI-BASIC.\n\nКалькулятор оснащён процессором с частотой 48 МГц и располагает примерно 150 КБ оперативной памяти для программ. Сама модель занимает менее 1 МБ и содержит 3,74 млн параметров.\n\nИз-за ограничений памяти CalcLM использует не только доступную оперативную память, но и часть видеобуфера экрана. Для этого приходится уменьшать количество отображаемых цветов.\n\nCalcLM…\n\n📅 1 января 2027\n📰 iXBT: гаджеты\n#гаджеты",
+  "published_at": "2027-01-01T13:31:44+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/HOiuda3GizPsxUGtYvII5MUFBpNZiD5gXXkFHRbvdUMD5cNhSiIWI0_7vmCfF8T2oHVTqBo-YRVBRYVvCWnz3iCL9p5iKfwZdXaW9v3T9z3PNfRLGgW3J6aKcuJFoEFL7HO0USMQlDXcSmrO-k1-X7vMH_LoF-tzxQJW9VkdQ_4EasRIjyogE5e-51I0GO0jvHoJ3yiNEttYQIN6A6YOijvK8W33G6mc2NzTUovhttw99EoUADmM0a_c8tAp-Ix0wsWAUgTh47U4o30XmZOa2RxjIgtXaZO6sqZqn3MguN2H9iaapKoO8yvOoEm8YiniunN6uGzCfgohhtZmaWyyYg.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/850",
+  "source_url": "https://www.ixbt.com/news/2027/01/01/razrabotcik-zapustil-ii-na-kalkuliatore-s-processorom-48-mgc-i-150-kb-operativnoi-pamiati-on-sam-piset-programmy.html"
+}

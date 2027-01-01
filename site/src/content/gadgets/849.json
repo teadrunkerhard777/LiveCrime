@@ -1,0 +1,8 @@
+{
+  "message_id": "849",
+  "text": "🔵 Четыре человека за 60 дней обучили ИИ-модель на 2,66 трлн параметров, которая обходит DeepSeek V4 Pro\n\nRiver AI представила открытую базовую модель River-1-Base, которую команда из четырёх человек разработала и обучила примерно за 60 дней. В отдельных тестах новинка превзошла DeepSeek V4 Pro Base, хотя для её обучения потребовалось примерно вдвое меньше вычислительных ресурсов и обучающих данных.\n\nМодель построена на архитектуре Mixture of Experts (MoE) и насчитывает 2,66 трлн параметров, однако при обработке каждого токена активируется только 52,8 млрд. В её составе 1536 экспертов, из которых одновременно задействуются 16.\n\nНа обучение ушло 15,42 трлн токенов и около 1,38 млн часов работы GPU. По расчётам River AI, при условной стоимости аренды…\n\n📅 1 января 2027\n📰 iXBT: искусственный интеллект\n#ИИ",
+  "published_at": "2027-01-01T10:32:18+00:00",
+  "image_url": "https://cdn4.telesco.pe/file/ISwgo1lN-5k3CAZnQOt30idxNaH-TfYYH_cvckUnFbydY93BWmA4hAwNNZMadevuDYZQ2b5fLKiAGt1dzTdQUdsdP5YZD_PN0B07dCfGAp2rKyVUMwMuHwnuUx0z5hdDGsLJodnt_zSkmiKaOzMe-VmVaJs4ASJ5Sly5Yh6A6p019WiyM3iWZlWD5sDITcWa2CFdV6V5XP1w5plMeUrjvfX6Bgk1OJr_XdCbwZs5Z_vopm12InFh7TMbpDzn_xl84c1dyU8TKkE08Dkq4j_NwDywzFEya3KiZHvqaHFxjNGj9BdYN0YnZvkp3Epi9VXOQm4v_-LlGLtRddh9SzEeMA.jpg",
+  "telegram_url": "https://t.me/trends_brands_money/849",
+  "source_url": "https://www.ixbt.com/news/2027/01/01/cetyre-celoveka-za-60-dnei-obucili-ii-model-na-266-trln-parametrov-kotoraia-obxodit-deepseek-v4-pro.html"
+}
